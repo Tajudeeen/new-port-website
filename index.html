@@ -10,7 +10,7 @@
     />
     <link rel="icon" type="image/svg+xml" href="ti-mark.svg" />
     <link rel="apple-touch-icon" href="ti-mark.svg" />
-    <link rel="canonical" href="https://github.com/Tajudeeen" />
+    <link rel="canonical" href="https://deeencode.vercel.app/" />
     <meta name="theme-color" content="#f5f3ec" />
 
     <meta property="og:type" content="website" />
@@ -18,7 +18,7 @@
     <meta property="og:title" content="Tajudeen Isah — Full-Stack &amp; Web3 Engineer" />
     <meta
       property="og:description"
-      content="Onchain dApps, agent infrastructure and trading terminals — every project public, every link live."
+      content="Explore 20 builds across treasury execution, tokenized stocks, data integrity, agent infrastructure, and Flutter mobile apps."
     />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:creator" content="@Deeen_Codes" />
@@ -112,8 +112,8 @@
               Full-stack engineer in Abuja, Nigeria. My dev story runs on both sides of
               web3 and well outside it — I ship production TypeScript dApps (trading
               terminals, agent infrastructure and risk tooling across Flare, Base, BNB
-              Chain, Somnia and Zama) and the same web and Flutter craft for everyday
-              products. Every project below is public and most are deployed.
+              Chain, Somnia, Solana, Arc and Zama) and the same web and Flutter craft for everyday
+              products. Explore the latest treasury, tokenized-stock, data integrity, and agent builds below. Public source and app links are listed where available.
             </p>
             <div class="hero-actions">
               <a class="button button-primary" href="#work">Explore the work</a>
@@ -130,7 +130,7 @@
             </div>
             <div class="console-body">
               <p><span>01</span> Read the contract before trusting it</p>
-              <p><span>02</span> Wire real state, never mock data</p>
+              <p><span>02</span> Separate live evidence from demo fixtures</p>
               <p><span>03</span> Handle the failure path first</p>
               <p class="console-success"><span>04</span> Ship it public and linkable</p>
             </div>
@@ -140,20 +140,20 @@
         <!-- ══════════ PROOF STRIP ══════════ -->
         <section class="proof-strip" aria-label="At a glance">
           <div>
-            <strong id="statRepos">21</strong>
+            <strong id="statRepos">26</strong>
             <span>public repos</span>
           </div>
           <div>
-            <strong>8</strong>
-            <span>live deployments</span>
+            <strong>20</strong>
+            <span>portfolio projects</span>
           </div>
           <div>
             <strong>5</strong>
-            <span>chains shipped on</span>
+            <span>recent builds</span>
           </div>
           <div>
-            <strong>0</strong>
-            <span>fabricated metrics</span>
+            <strong>2</strong>
+            <span>Flutter apps</span>
           </div>
         </section>
 
@@ -219,390 +219,280 @@
         <section class="marketplace-section section-shell" id="work">
           <div class="section-heading">
             <div>
-              <p class="eyebrow">Selected work</p>
-              <h2>Projects that shipped.</h2>
+              <p class="eyebrow">The build catalog</p>
+              <h2>From idea to working software.</h2>
             </div>
-            <p>Filter by domain. Every card links to source you can read.</p>
+            <p>Recent builds first. Explore the app, inspect the source, and see what each project does.</p>
           </div>
 
           <div class="search-panel">
-            <div class="filter-actions" role="tablist" aria-label="Filter projects">
-              <button class="button button-compact is-active" data-filter="all" role="tab" aria-selected="true">
+            <label class="project-search" for="projectSearch"><span>Find a build</span><input id="projectSearch" type="search" placeholder="Search projects, chains, or tools" aria-controls="projectGrid" /></label>
+            <div class="filter-actions" role="group" aria-label="Filter projects">
+              <button class="button button-compact is-active" data-filter="all" aria-pressed="true">
                 All work
               </button>
-              <button class="button button-compact" data-filter="defi" role="tab" aria-selected="false">
+              <button class="button button-compact" data-filter="defi" aria-pressed="false">
                 DeFi
               </button>
-              <button class="button button-compact" data-filter="agents" role="tab" aria-selected="false">
+              <button class="button button-compact" data-filter="agents" aria-pressed="false">
                 Agents
               </button>
-              <button class="button button-compact" data-filter="risk" role="tab" aria-selected="false">
+              <button class="button button-compact" data-filter="risk" aria-pressed="false">
                 Risk
               </button>
-              <button class="button button-compact" data-filter="product" role="tab" aria-selected="false">
+              <button class="button button-compact" data-filter="product" aria-pressed="false">
                 Product
               </button>
             </div>
-            <p class="filter-note" id="filterNote">Showing all 12 projects.</p>
+            <p class="filter-note" id="filterNote" role="status" aria-live="polite">Showing all 20 projects.</p>
           </div>
 
           <div class="agent-grid" id="projectGrid">
-            <!-- Sluice -->
-            <article class="agent-card" data-tags="defi">
+            <article class="agent-card" data-project="remain" data-tags="defi risk product">
               <div class="agent-card-topline">
-                <span class="agent-avatar">SL</span>
-                <div class="agent-card-statuses">
-                  <span class="status-pill status-positive">Live</span>
-                  <span class="status-pill status-brand">Somnia</span>
-                </div>
+                <span class="project-logo logo-remain"><img src="assets/projects/remain.png" alt="Remain logo" width="64" height="64" loading="lazy" decoding="async" /></span>
+                <div class="agent-card-statuses"><span class="status-pill status-brand">BNB Chain</span><span class="status-pill status-warning">Execution disabled</span></div>
               </div>
-              <div class="agent-card-heading">
-                <h2>Sluice</h2>
-              </div>
-              <p class="agent-description">
-                A DreamDEX event-contracts trading terminal — orderbook, positions and
-                settlement for onchain event markets in a keyboard-first UI.
-              </p>
-              <div class="chip-list">
-                <span class="chip">TypeScript</span><span class="chip">viem</span
-                ><span class="chip">Event contracts</span>
-              </div>
-              <div class="agent-card-footer">
-                <span>Trading terminal</span>
-                <span>
-                  <a class="text-link" href="https://tajudeeen.github.io/sluice/" target="_blank" rel="noopener">Live ↗</a>
-                  &nbsp;
-                  <a class="text-link" href="https://github.com/Tajudeeen/sluice" target="_blank" rel="noopener">Source ↗</a>
-                </span>
-              </div>
+              <div class="agent-card-heading"><div><p class="project-recency">Recent build</p><h3>Remain</h3></div></div>
+              <p class="project-tagline">Raise cash. Stay invested.</p>
+              <p class="agent-description">Cash-target planning for BSC tokenized stocks. Choose the USDT you need, preserve a retained-position floor, and inspect BellGuard checks. Paper Studio is a separate simulation. Real-money execution is disabled.</p>
+              <div class="chip-list"><span class="chip">TypeScript</span><span class="chip">Binance Web3 API</span><span class="chip">Cloudflare</span><span class="chip">BellGuard</span></div>
+              <div class="agent-card-footer"><span>Cash-first planning</span><span class="project-links"><a class="text-link" href="https://remain-paper.pages.dev/" target="_blank" rel="noopener noreferrer" aria-label="App for Remain">App ↗</a><a class="text-link" href="https://remain-paper.pages.dev/studio" target="_blank" rel="noopener noreferrer" aria-label="Demo for Remain">Demo ↗</a><a class="text-link" href="https://github.com/Tajudeeen/remain" target="_blank" rel="noopener noreferrer" aria-label="Source for Remain">Source ↗</a></span></div>
             </article>
 
-            <!-- Ambit -->
-            <article class="agent-card" data-tags="agents">
+            <article class="agent-card" data-project="gapwitness" data-tags="risk product">
               <div class="agent-card-topline">
-                <span class="agent-avatar">AM</span>
-                <div class="agent-card-statuses">
-                  <span class="status-pill status-brand">BNB Chain</span>
-                  <span class="status-pill status-neutral">Monorepo</span>
-                </div>
+                <span class="project-logo logo-gapwitness"><img src="assets/projects/gapwitness.svg" alt="GapWitness logo" width="64" height="64" loading="lazy" decoding="async" /></span>
+                <div class="agent-card-statuses"><span class="status-pill status-neutral">Environmental data</span><span class="status-pill status-brand">Sepolia</span></div>
               </div>
-              <div class="agent-card-heading">
-                <h2>Ambit</h2>
-              </div>
-              <p class="agent-description">
-                A verified marketplace for autonomous agents on BNB Smart Chain. Indexes
-                ERC-8004 identity and feedback, scores trust deterministically, and never
-                inserts fictional listings.
-              </p>
-              <div class="chip-list">
-                <span class="chip">Next.js</span><span class="chip">ERC-8004</span
-                ><span class="chip">Prisma</span><span class="chip">Docker</span>
-              </div>
-              <div class="agent-card-footer">
-                <span>Agent trust layer</span>
-                <span>
-                  <a class="text-link" href="https://github.com/Tajudeeen/ambit" target="_blank" rel="noopener">Source ↗</a>
-                </span>
-              </div>
+              <div class="agent-card-heading"><div><p class="project-recency">Recent build</p><h3>GapWitness</h3></div></div>
+              <p class="project-tagline">Witness the hours that were missing.</p>
+              <p class="agent-description">Checks hourly environmental CSVs against a declared observation window. Exposes missing hours and invalid measurements, then preserves compact evidence for independent verification on Ethereum Sepolia.</p>
+              <div class="chip-list"><span class="chip">CSV integrity</span><span class="chip">Checker API</span><span class="chip">Solidity</span><span class="chip">Sepolia</span></div>
+              <div class="agent-card-footer"><span>Environmental evidence</span><span class="project-links"><a class="text-link" href="https://gapwitness-web.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="App for GapWitness">App ↗</a><a class="text-link" href="https://github.com/Tajudeeen/gapwitness" target="_blank" rel="noopener noreferrer" aria-label="Source for GapWitness">Source ↗</a></span></div>
             </article>
 
-            <!-- LedgerGuard -->
-            <article class="agent-card" data-tags="risk agents">
+            <article class="agent-card" data-project="interminal" data-tags="defi risk">
               <div class="agent-card-topline">
-                <span class="agent-avatar">LG</span>
-                <div class="agent-card-statuses">
-                  <span class="status-pill status-positive">Live</span>
-                  <span class="status-pill status-brand">Flare</span>
-                </div>
+                <span class="project-logo logo-interminal"><img src="assets/projects/interminal.svg" alt="Interminal logo" width="64" height="64" loading="lazy" decoding="async" /></span>
+                <div class="agent-card-statuses"><span class="status-pill status-brand">Arc Mainnet</span><span class="status-pill status-neutral">Treasury</span></div>
               </div>
-              <div class="agent-card-heading">
-                <h2>LedgerGuard</h2>
-              </div>
-              <p class="agent-description">
-                Risk-aware agent selection for FXRP minting on Flare. Scores FAssets agents
-                on real collateral health so a user knows the risk before committing funds.
-              </p>
-              <div class="chip-list">
-                <span class="chip">TypeScript</span><span class="chip">FAssets</span
-                ><span class="chip">Coston2</span>
-              </div>
-              <div class="agent-card-footer">
-                <span>Risk scoring</span>
-                <span>
-                  <a class="text-link" href="https://ledgerguard-app.vercel.app/" target="_blank" rel="noopener">Live ↗</a>
-                  &nbsp;
-                  <a class="text-link" href="https://github.com/Tajudeeen/ledgerguard" target="_blank" rel="noopener">Source ↗</a>
-                </span>
-              </div>
+              <div class="agent-card-heading"><div><p class="project-recency">Recent build</p><h3>Interminal</h3></div></div>
+              <p class="project-tagline">Reserve first. Bound the execution. Verify the settlement.</p>
+              <p class="agent-description">An Arc mainnet treasury desk that protects an explicit USDC operating reserve, reviews policy-eligible capital, and signs bounded execution terms. Export receipts that others can verify without a wallet.</p>
+              <div class="chip-list"><span class="chip">Arc Mainnet</span><span class="chip">USDC</span><span class="chip">EIP-712</span><span class="chip">Receipts</span></div>
+              <div class="agent-card-footer"><span>Treasury execution</span><span class="project-links"><a class="text-link" href="https://useinterminal.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="App for Interminal">App ↗</a><a class="text-link" href="https://github.com/Tajudeeen/interminal-" target="_blank" rel="noopener noreferrer" aria-label="Source for Interminal">Source ↗</a></span></div>
             </article>
 
-            <!-- TrustPay -->
-            <article class="agent-card" data-tags="agents risk">
+            <article class="agent-card" data-project="afterhours" data-tags="defi risk agents">
               <div class="agent-card-topline">
-                <span class="agent-avatar">TP</span>
-                <div class="agent-card-statuses">
-                  <span class="status-pill status-positive">Live</span>
-                  <span class="status-pill status-neutral">Reputation</span>
-                </div>
+                <span class="project-logo logo-afterhours"><img src="assets/projects/afterhours.png" alt="AfterHours logo" width="64" height="64" loading="lazy" decoding="async" /></span>
+                <div class="agent-card-statuses"><span class="status-pill status-brand">Solana</span><span class="status-pill status-neutral">Tokenized stocks</span></div>
               </div>
-              <div class="agent-card-heading">
-                <h2>TrustPay Agent</h2>
-              </div>
-              <p class="agent-description">
-                A payment agent that gates every outgoing payment behind onchain
-                reputation, so autonomous spend can never outrun earned trust.
-              </p>
-              <div class="chip-list">
-                <span class="chip">TypeScript</span><span class="chip">ERC-8004</span
-                ><span class="chip">Payments</span>
-              </div>
-              <div class="agent-card-footer">
-                <span>Payment gating</span>
-                <span>
-                  <a class="text-link" href="https://trustpay-agent.vercel.app" target="_blank" rel="noopener">Live ↗</a>
-                  &nbsp;
-                  <a class="text-link" href="https://github.com/Tajudeeen/trustpay-agent" target="_blank" rel="noopener">Source ↗</a>
-                </span>
-              </div>
+              <div class="agent-card-heading"><div><p class="project-recency">Recent build</p><h3>AfterHours</h3></div></div>
+              <p class="project-tagline">24/7 intelligence for tokenized stocks.</p>
+              <p class="agent-description">A Solana intelligence and risk workspace for tokenized equities. Compares Pyth reference feeds and onchain prices, monitors PreStocks, and exposes drift, policy limits, and verification evidence.</p>
+              <div class="chip-list"><span class="chip">Solana</span><span class="chip">Pyth</span><span class="chip">PreStocks</span><span class="chip">Next.js</span></div>
+              <div class="agent-card-footer"><span>Equity intelligence</span><span class="project-links"><a class="text-link" href="https://afterhour-web.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="App for AfterHours">App ↗</a><a class="text-link" href="https://github.com/Tajudeeen/afterhour" target="_blank" rel="noopener noreferrer" aria-label="Source for AfterHours">Source ↗</a></span></div>
             </article>
 
-            <!-- BlackBox -->
-            <article class="agent-card" data-tags="defi">
+            <article class="agent-card" data-project="allopal" data-tags="agents risk product">
               <div class="agent-card-topline">
-                <span class="agent-avatar">BB</span>
-                <div class="agent-card-statuses">
-                  <span class="status-pill status-positive">Live</span>
-                  <span class="status-pill status-brand">Zama FHE</span>
-                </div>
+                <span class="project-logo logo-allopal"><img src="assets/projects/allopal.png" alt="Allopal logo" width="64" height="64" loading="lazy" decoding="async" /></span>
+                <div class="agent-card-statuses"><span class="status-pill status-warning">In development</span><span class="status-pill status-neutral">Private source</span></div>
               </div>
-              <div class="agent-card-heading">
-                <h2>BlackBox</h2>
-              </div>
-              <p class="agent-description">
-                A confidential prediction market powered by fully homomorphic encryption.
-                Positions stay encrypted onchain until settlement resolves them.
-              </p>
-              <div class="chip-list">
-                <span class="chip">Solidity</span><span class="chip">Zama FHE</span
-                ><span class="chip">TypeScript</span>
-              </div>
-              <div class="agent-card-footer">
-                <span>Prediction market</span>
-                <span>
-                  <a class="text-link" href="https://black-box-zama.vercel.app" target="_blank" rel="noopener">Live ↗</a>
-                  &nbsp;
-                  <a class="text-link" href="https://github.com/Tajudeeen/BlackBox" target="_blank" rel="noopener">Source ↗</a>
-                </span>
-              </div>
+              <div class="agent-card-heading"><div><p class="project-recency">Recent build</p><h3>Allopal</h3></div></div>
+              <p class="project-tagline">Human mandate. Policy check. PayPal execution.</p>
+              <p class="agent-description">A spending authorization layer for agentic commerce. Humans define the mandate, deterministic server checks decide whether a request passes, and a ledger records the PayPal sandbox payment lifecycle.</p>
+              <div class="chip-list"><span class="chip">Next.js</span><span class="chip">PayPal Sandbox</span><span class="chip">Prisma</span><span class="chip">Policy engine</span></div>
+              <div class="agent-card-footer"><span>Agentic commerce</span><span class="project-links"><span class="project-private">In development</span></span></div>
             </article>
 
-            <!-- Postern -->
-            <article class="agent-card" data-tags="agents risk">
+            <article class="agent-card" data-project="precursor" data-tags="defi risk agents">
               <div class="agent-card-topline">
-                <span class="agent-avatar">PO</span>
-                <div class="agent-card-statuses">
-                  <span class="status-pill status-brand">Base</span>
-                  <span class="status-pill status-warning">Guardrail</span>
-                </div>
+                <span class="project-logo logo-precursor"><img src="assets/projects/precursor.svg" alt="Precursor logo" width="64" height="64" loading="lazy" decoding="async" /></span>
+                <div class="agent-card-statuses"><span class="status-pill status-neutral">Prototype</span><span class="status-pill status-brand">EVM</span></div>
               </div>
-              <div class="agent-card-heading">
-                <h2>Postern</h2>
-              </div>
-              <p class="agent-description">
-                A pre-transaction guardian for AI agents on Base. Simulates and screens
-                calldata before an agent is ever allowed to sign it.
-              </p>
-              <div class="chip-list">
-                <span class="chip">TypeScript</span><span class="chip">Simulation</span
-                ><span class="chip">Base</span>
-              </div>
-              <div class="agent-card-footer">
-                <span>Transaction firewall</span>
-                <span>
-                  <a class="text-link" href="https://github.com/Tajudeeen/postern" target="_blank" rel="noopener">Source ↗</a>
-                </span>
-              </div>
+              <div class="agent-card-heading"><div><h3>Precursor</h3></div></div>
+              <p class="project-tagline">Catch the sequence before the loss.</p>
+              <p class="agent-description">Behavior-first DeFi defense. Detects suspicious event sequences, reconstructs attack paths, simulates collateral invariants, and routes unsafe actions through a deterministic onchain security gate.</p>
+              <div class="chip-list"><span class="chip">Foundry</span><span class="chip">EVM events</span><span class="chip">Simulation</span><span class="chip">Policy gating</span></div>
+              <div class="agent-card-footer"><span>Pre-transaction defense</span><span class="project-links"><a class="text-link" href="https://github.com/Tajudeeen/precursor" target="_blank" rel="noopener noreferrer" aria-label="Source for Precursor">Source ↗</a></span></div>
             </article>
 
-            <!-- UpTimeKit -->
-            <article class="agent-card" data-tags="risk">
+            <article class="agent-card" data-project="bulkhead" data-tags="defi risk">
               <div class="agent-card-topline">
-                <span class="agent-avatar">UK</span>
-                <div class="agent-card-statuses">
-                  <span class="status-pill status-positive">Live</span>
-                  <span class="status-pill status-brand">Base</span>
-                </div>
+                <span class="project-logo logo-bulkhead" role="img" aria-label="Bulkhead logo">B</span>
+                <div class="agent-card-statuses"><span class="status-pill status-neutral">Prototype</span><span class="status-pill status-brand">Cross-chain</span></div>
               </div>
-              <div class="agent-card-heading">
-                <h2>UpTimeKit</h2>
-              </div>
-              <p class="agent-description">
-                A production dashboard tracking the health and uptime of the Base
-                blockchain — RPC latency, block cadence and incident history.
-              </p>
-              <div class="chip-list">
-                <span class="chip">TypeScript</span><span class="chip">Observability</span
-                ><span class="chip">Charts</span>
-              </div>
-              <div class="agent-card-footer">
-                <span>Chain monitoring</span>
-                <span>
-                  <a class="text-link" href="https://baseuptimekit.vercel.app" target="_blank" rel="noopener">Live ↗</a>
-                  &nbsp;
-                  <a class="text-link" href="https://github.com/Tajudeeen/UpTimeKit" target="_blank" rel="noopener">Source ↗</a>
-                </span>
-              </div>
+              <div class="agent-card-heading"><div><h3>Bulkhead</h3></div></div>
+              <p class="project-tagline">Keep one distressed pool from sinking the rest.</p>
+              <p class="agent-description">A Creditcoin and Attestcoin risk-silo prototype. Relays source-chain proofs, verifies them through a gateway, and halts only the affected collateral cluster when its published distress threshold is crossed.</p>
+              <div class="chip-list"><span class="chip">Creditcoin</span><span class="chip">Attestcoin</span><span class="chip">USC SDK</span><span class="chip">Solidity</span></div>
+              <div class="agent-card-footer"><span>Collateral isolation</span><span class="project-links"><a class="text-link" href="https://github.com/Tajudeeen/bulkhead" target="_blank" rel="noopener noreferrer" aria-label="Source for Bulkhead">Source ↗</a></span></div>
             </article>
 
-            <!-- TradeMind -->
-            <article class="agent-card" data-tags="defi">
+            <article class="agent-card" data-project="sluice" data-tags="defi risk">
               <div class="agent-card-topline">
-                <span class="agent-avatar">TM</span>
-                <div class="agent-card-statuses">
-                  <span class="status-pill status-positive">Live</span>
-                  <span class="status-pill status-neutral">Analytics</span>
-                </div>
+                <span class="project-logo logo-sluice"><img src="assets/projects/sluice.svg" alt="Sluice Markets logo" width="64" height="64" loading="lazy" decoding="async" /></span>
+                <div class="agent-card-statuses"><span class="status-pill status-brand">Somnia</span><span class="status-pill status-neutral">Event contracts</span></div>
               </div>
-              <div class="agent-card-heading">
-                <h2>TradeMind</h2>
-              </div>
-              <p class="agent-description">
-                Trading intelligence that blends onchain data, automation and analytics
-                into one decision surface instead of six browser tabs.
-              </p>
-              <div class="chip-list">
-                <span class="chip">TypeScript</span><span class="chip">Automation</span
-                ><span class="chip">Charts</span>
-              </div>
-              <div class="agent-card-footer">
-                <span>Trading analytics</span>
-                <span>
-                  <a class="text-link" href="https://trade-mind.vercel.app" target="_blank" rel="noopener">Live ↗</a>
-                  &nbsp;
-                  <a class="text-link" href="https://github.com/Tajudeeen/TradeMind" target="_blank" rel="noopener">Source ↗</a>
-                </span>
-              </div>
+              <div class="agent-card-heading"><div><h3>Sluice Markets</h3></div></div>
+              <p class="project-tagline">Trade the signal. Control the risk.</p>
+              <p class="agent-description">A DreamDEX event-contracts terminal on Somnia Shannon. Inspect order books, set limits, review positions and settlement, and turn a maximum-loss budget into a bounded order with Safe Size.</p>
+              <div class="chip-list"><span class="chip">TypeScript</span><span class="chip">viem</span><span class="chip">DreamDEX</span><span class="chip">Safe Size</span></div>
+              <div class="agent-card-footer"><span>Trading terminal</span><span class="project-links"><a class="text-link" href="https://tajudeeen.github.io/sluice/" target="_blank" rel="noopener noreferrer" aria-label="App for Sluice Markets">App ↗</a><a class="text-link" href="https://github.com/Tajudeeen/sluice" target="_blank" rel="noopener noreferrer" aria-label="Source for Sluice Markets">Source ↗</a></span></div>
             </article>
 
-            <!-- Parallax -->
-            <article class="agent-card" data-tags="agents">
+            <article class="agent-card" data-project="ambit" data-tags="agents risk">
               <div class="agent-card-topline">
-                <span class="agent-avatar">PX</span>
-                <div class="agent-card-statuses">
-                  <span class="status-pill status-neutral">Infrastructure</span>
-                </div>
+                <span class="project-logo logo-ambit" role="img" aria-label="Ambit logo">A</span>
+                <div class="agent-card-statuses"><span class="status-pill status-brand">BNB Chain</span><span class="status-pill status-neutral">Agent infrastructure</span></div>
               </div>
-              <div class="agent-card-heading">
-                <h2>Parallax</h2>
-              </div>
-              <p class="agent-description">
-                A modular AI operating system — a TypeScript monorepo for composing agents,
-                tools and long-running workflows.
-              </p>
-              <div class="chip-list">
-                <span class="chip">TypeScript</span><span class="chip">Monorepo</span
-                ><span class="chip">pnpm</span>
-              </div>
-              <div class="agent-card-footer">
-                <span>Agent runtime</span>
-                <span>
-                  <a class="text-link" href="https://github.com/Tajudeeen/parallax" target="_blank" rel="noopener">Source ↗</a>
-                </span>
-              </div>
+              <div class="agent-card-heading"><div><h3>Ambit</h3></div></div>
+              <p class="project-tagline">Evidence before authority.</p>
+              <p class="agent-description">An agent marketplace and trust layer on BNB Smart Chain. Turns ERC-8004 identity into transparent evidence and deterministic trust scores, with policy, risk, and simulation checks for bounded execution.</p>
+              <div class="chip-list"><span class="chip">Next.js</span><span class="chip">ERC-8004</span><span class="chip">Prisma</span><span class="chip">Altana</span></div>
+              <div class="agent-card-footer"><span>Agent trust layer</span><span class="project-links"><a class="text-link" href="https://github.com/Tajudeeen/ambit" target="_blank" rel="noopener noreferrer" aria-label="Source for Ambit">Source ↗</a></span></div>
             </article>
 
-            <!-- ROOT -->
-            <article class="agent-card" data-tags="defi">
+            <article class="agent-card" data-project="ledgerguard" data-tags="risk agents">
               <div class="agent-card-topline">
-                <span class="agent-avatar">RT</span>
-                <div class="agent-card-statuses">
-                  <span class="status-pill status-neutral">Non-custodial</span>
-                </div>
+                <span class="project-logo logo-ledgerguard"><img src="assets/projects/ledgerguard.svg" alt="LedgerGuard logo" width="64" height="64" loading="lazy" decoding="async" /></span>
+                <div class="agent-card-statuses"><span class="status-pill status-brand">Flare</span><span class="status-pill status-neutral">Coston2</span></div>
               </div>
-              <div class="agent-card-heading">
-                <h2>ROOT</h2>
-              </div>
-              <p class="agent-description">
-                A non-custodial DeFi yield app — users keep their keys while strategies
-                route and compound onchain.
-              </p>
-              <div class="chip-list">
-                <span class="chip">JavaScript</span><span class="chip">DeFi</span
-                ><span class="chip">Yield</span>
-              </div>
-              <div class="agent-card-footer">
-                <span>Yield aggregation</span>
-                <span>
-                  <a class="text-link" href="https://github.com/Tajudeeen/root" target="_blank" rel="noopener">Source ↗</a>
-                </span>
-              </div>
+              <div class="agent-card-heading"><div><h3>LedgerGuard</h3></div></div>
+              <p class="project-tagline">Read from Flare. Ranked by math. Anchored on Coston2.</p>
+              <p class="agent-description">FXRP collateral intelligence on Flare Coston2. Ranks agents by crash survival and redemption coverage, reads the Core Vault mint throttle, and anchors replayable ranking evidence onchain.</p>
+              <div class="chip-list"><span class="chip">TypeScript</span><span class="chip">FAssets</span><span class="chip">Coston2</span><span class="chip">Risk scoring</span></div>
+              <div class="agent-card-footer"><span>Collateral intelligence</span><span class="project-links"><a class="text-link" href="https://ledgerguard-app.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="App for LedgerGuard">App ↗</a><a class="text-link" href="https://github.com/Tajudeeen/ledgerguard" target="_blank" rel="noopener noreferrer" aria-label="Source for LedgerGuard">Source ↗</a></span></div>
             </article>
 
-            <!-- Cynosure -->
-            <article class="agent-card" data-tags="product">
+            <article class="agent-card" data-project="trustpay" data-tags="agents risk">
               <div class="agent-card-topline">
-                <span class="agent-avatar">CC</span>
-                <div class="agent-card-statuses">
-                  <span class="status-pill status-positive">Live</span>
-                  <span class="status-pill status-neutral">Brand site</span>
-                </div>
+                <span class="project-logo logo-trustpay" role="img" aria-label="TrustPay Agent logo">TrustPay <em>Agent</em></span>
+                <div class="agent-card-statuses"><span class="status-pill status-brand">Arc Testnet</span><span class="status-pill status-neutral">x402</span></div>
               </div>
-              <div class="agent-card-heading">
-                <h2>Cynosure Couture</h2>
-              </div>
-              <p class="agent-description">
-                A fashion designer's brand site — editorial layout, lookbook gallery and
-                enquiry flow, hand-built without a template.
-              </p>
-              <div class="chip-list">
-                <span class="chip">HTML</span><span class="chip">CSS</span
-                ><span class="chip">JavaScript</span>
-              </div>
-              <div class="agent-card-footer">
-                <span>Client work</span>
-                <span>
-                  <a class="text-link" href="https://cynosure-couture.vercel.app" target="_blank" rel="noopener">Live ↗</a>
-                  &nbsp;
-                  <a class="text-link" href="https://github.com/Tajudeeen/cynosure_couture" target="_blank" rel="noopener">Source ↗</a>
-                </span>
-              </div>
+              <div class="agent-card-heading"><div><h3>TrustPay Agent</h3></div></div>
+              <p class="project-tagline">It checks before it pays.</p>
+              <p class="agent-description">Reputation-backed x402 payments on Arc Testnet. A deterministic trust check approves, requests confirmation, or rejects a provider before USDC payment. AI explains the decision.</p>
+              <div class="chip-list"><span class="chip">TypeScript</span><span class="chip">x402</span><span class="chip">USDC</span><span class="chip">Reputation</span></div>
+              <div class="agent-card-footer"><span>Payment gating</span><span class="project-links"><a class="text-link" href="https://trustpay-agent.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="App for TrustPay Agent">App ↗</a><a class="text-link" href="https://github.com/Tajudeeen/trustpay-agent" target="_blank" rel="noopener noreferrer" aria-label="Source for TrustPay Agent">Source ↗</a></span></div>
             </article>
 
-            <!-- Flutter -->
-            <article class="agent-card" data-tags="product">
+            <article class="agent-card" data-project="blackbox" data-tags="defi">
               <div class="agent-card-topline">
-                <span class="agent-avatar">FL</span>
-                <div class="agent-card-statuses">
-                  <span class="status-pill status-neutral">Flutter</span>
-                  <span class="status-pill status-neutral">Mobile</span>
-                </div>
+                <span class="project-logo logo-blackbox" role="img" aria-label="BlackBox logo">BLACKBOX</span>
+                <div class="agent-card-statuses"><span class="status-pill status-brand">Zama FHE</span><span class="status-pill status-neutral">Testnet</span></div>
               </div>
-              <div class="agent-card-heading">
-                <h2>SeeTru &amp; SendMe</h2>
+              <div class="agent-card-heading"><div><h3>BlackBox</h3></div></div>
+              <p class="project-tagline">Your prediction stays encrypted.</p>
+              <p class="agent-description">A confidential prediction market using Zama fully homomorphic encryption. Predictions, amounts, and outcome shares stay encrypted through settlement in a Sepolia testnet demonstration.</p>
+              <div class="chip-list"><span class="chip">Solidity</span><span class="chip">Zama FHE</span><span class="chip">TypeScript</span><span class="chip">Sepolia</span></div>
+              <div class="agent-card-footer"><span>Prediction market</span><span class="project-links"><a class="text-link" href="https://black-box-zama.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="App for BlackBox">App ↗</a><a class="text-link" href="https://github.com/Tajudeeen/BlackBox" target="_blank" rel="noopener noreferrer" aria-label="Source for BlackBox">Source ↗</a></span></div>
+            </article>
+
+            <article class="agent-card" data-project="postern" data-tags="agents risk">
+              <div class="agent-card-topline">
+                <span class="project-logo logo-postern" role="img" aria-label="Postern logo">P</span>
+                <div class="agent-card-statuses"><span class="status-pill status-brand">Base</span><span class="status-pill status-neutral">Read-only</span></div>
               </div>
-              <p class="agent-description">
-                Two Dart/Flutter apps — a crypto intelligence client and an errand-running
-                marketplace with live job matching.
-              </p>
-              <div class="chip-list">
-                <span class="chip">Dart</span><span class="chip">Flutter</span
-                ><span class="chip">Mobile</span>
+              <div class="agent-card-heading"><div><h3>Postern</h3></div></div>
+              <p class="project-tagline">Know what your agent is about to do.</p>
+              <p class="agent-description">A read-only pre-transaction guardian on Base. Combines registry evidence, supported-call simulation, and behavioral drift into a deterministic ALLOW, WARN, or BLOCK assessment.</p>
+              <div class="chip-list"><span class="chip">TypeScript</span><span class="chip">ERC-8004</span><span class="chip">Simulation</span><span class="chip">Base</span></div>
+              <div class="agent-card-footer"><span>Transaction screening</span><span class="project-links"><a class="text-link" href="https://github.com/Tajudeeen/postern" target="_blank" rel="noopener noreferrer" aria-label="Source for Postern">Source ↗</a></span></div>
+            </article>
+
+            <article class="agent-card" data-project="uptimekit" data-tags="risk">
+              <div class="agent-card-topline">
+                <span class="project-logo logo-uptimekit"><img src="assets/projects/uptimekit.svg" alt="UptimeKit logo" width="64" height="64" loading="lazy" decoding="async" /></span>
+                <div class="agent-card-statuses"><span class="status-pill status-brand">Base Mainnet</span><span class="status-pill status-neutral">Observability</span></div>
               </div>
-              <div class="agent-card-footer">
-                <span>Mobile apps</span>
-                <span>
-                  <a class="text-link" href="https://github.com/Tajudeeen/SeeTru" target="_blank" rel="noopener">SeeTru ↗</a>
-                  &nbsp;
-                  <a class="text-link" href="https://github.com/Tajudeeen/SendMe" target="_blank" rel="noopener">SendMe ↗</a>
-                </span>
+              <div class="agent-card-heading"><div><h3>UptimeKit</h3></div></div>
+              <p class="project-tagline">Real-time Base network health.</p>
+              <p class="agent-description">A Base mainnet monitoring dashboard for RPC latency, block cadence, gas, network metrics, and recent activity. Polls onchain data and surfaces endpoint status changes.</p>
+              <div class="chip-list"><span class="chip">TypeScript</span><span class="chip">viem</span><span class="chip">Recharts</span><span class="chip">Base</span></div>
+              <div class="agent-card-footer"><span>Chain monitoring</span><span class="project-links"><a class="text-link" href="https://baseuptimekit.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="App for UptimeKit">App ↗</a><a class="text-link" href="https://github.com/Tajudeeen/UpTimeKit" target="_blank" rel="noopener noreferrer" aria-label="Source for UptimeKit">Source ↗</a></span></div>
+            </article>
+
+            <article class="agent-card" data-project="trademind" data-tags="agents defi">
+              <div class="agent-card-topline">
+                <span class="project-logo logo-trademind"><img src="assets/projects/trademind.svg" alt="TradeMind logo" width="64" height="64" loading="lazy" decoding="async" /></span>
+                <div class="agent-card-statuses"><span class="status-pill status-brand">AI agent</span><span class="status-pill status-warning">Simulated trades</span></div>
               </div>
+              <div class="agent-card-heading"><div><h3>TradeMind</h3></div></div>
+              <p class="project-tagline">An agent that remembers how you trade.</p>
+              <p class="agent-description">A personal AI trading assistant with persistent behavior memory. Extracts recurring patterns, adapts its responses, and records simulated trade history using file-backed storage.</p>
+              <div class="chip-list"><span class="chip">TypeScript</span><span class="chip">Agent memory</span><span class="chip">Behavior learning</span><span class="chip">Next.js</span></div>
+              <div class="agent-card-footer"><span>Trading assistant</span><span class="project-links"><a class="text-link" href="https://trade-mind.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="App for TradeMind">App ↗</a><a class="text-link" href="https://github.com/Tajudeeen/TradeMind" target="_blank" rel="noopener noreferrer" aria-label="Source for TradeMind">Source ↗</a></span></div>
+            </article>
+
+            <article class="agent-card" data-project="parallax" data-tags="agents">
+              <div class="agent-card-topline">
+                <span class="project-logo logo-parallax" role="img" aria-label="Parallax logo">PARALLAX</span>
+                <div class="agent-card-statuses"><span class="status-pill status-neutral">Infrastructure</span></div>
+              </div>
+              <div class="agent-card-heading"><div><h3>Parallax</h3></div></div>
+              <p class="project-tagline">Compose agents, tools, and lasting workflows.</p>
+              <p class="agent-description">A modular AI operating system in a TypeScript monorepo. Provides an agent console and the foundations for composing tools and long-running workflows.</p>
+              <div class="chip-list"><span class="chip">TypeScript</span><span class="chip">Monorepo</span><span class="chip">pnpm</span><span class="chip">Agent runtime</span></div>
+              <div class="agent-card-footer"><span>Agent runtime</span><span class="project-links"><a class="text-link" href="https://github.com/Tajudeeen/parallax" target="_blank" rel="noopener noreferrer" aria-label="Source for Parallax">Source ↗</a></span></div>
+            </article>
+
+            <article class="agent-card" data-project="root" data-tags="defi">
+              <div class="agent-card-topline">
+                <span class="project-logo logo-root"><img src="assets/projects/root.svg" alt="ROOT logo" width="64" height="64" loading="lazy" decoding="async" /></span>
+                <div class="agent-card-statuses"><span class="status-pill status-neutral">Non-custodial</span><span class="status-pill status-brand">Testnet</span></div>
+              </div>
+              <div class="agent-card-heading"><div><h3>ROOT</h3></div></div>
+              <p class="project-tagline">Plant capital. Stream yield. Harvest anytime.</p>
+              <p class="agent-description">A non-custodial DeFi yield prototype with deposit, withdrawal, compounding, and onchain history interfaces. The documented smart-contract workflow uses Ethereum Sepolia.</p>
+              <div class="chip-list"><span class="chip">JavaScript</span><span class="chip">Solidity</span><span class="chip">ethers.js</span><span class="chip">Sepolia</span></div>
+              <div class="agent-card-footer"><span>Yield prototype</span><span class="project-links"><a class="text-link" href="https://github.com/Tajudeeen/root" target="_blank" rel="noopener noreferrer" aria-label="Source for ROOT">Source ↗</a></span></div>
+            </article>
+
+            <article class="agent-card" data-project="cynosure" data-tags="product">
+              <div class="agent-card-topline">
+                <span class="project-logo logo-cynosure" role="img" aria-label="Cynosure Couture logo">Cynosure<em>Couture</em></span>
+                <div class="agent-card-statuses"><span class="status-pill status-neutral">Brand site</span></div>
+              </div>
+              <div class="agent-card-heading"><div><h3>Cynosure Couture</h3></div></div>
+              <p class="project-tagline">Custom fashion that fits your story.</p>
+              <p class="agent-description">A fashion brand website with editorial layouts, a lookbook, booking and enquiry flows. Hand-built with HTML, CSS, and JavaScript.</p>
+              <div class="chip-list"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span></div>
+              <div class="agent-card-footer"><span>Client work</span><span class="project-links"><a class="text-link" href="https://github.com/Tajudeeen/cynosure_couture" target="_blank" rel="noopener noreferrer" aria-label="Source for Cynosure Couture">Source ↗</a></span></div>
+            </article>
+
+            <article class="agent-card" data-project="seetru" data-tags="product defi">
+              <div class="agent-card-topline">
+                <span class="project-logo logo-seetru"><img src="assets/projects/seetru.svg" alt="SeeTru logo" width="64" height="64" loading="lazy" decoding="async" /></span>
+                <div class="agent-card-statuses"><span class="status-pill status-brand">Flutter</span><span class="status-pill status-neutral">Mobile</span></div>
+              </div>
+              <div class="agent-card-heading"><div><h3>SeeTru</h3></div></div>
+              <p class="project-tagline">See the Truth in Crypto.</p>
+              <p class="agent-description">A Flutter crypto intelligence app with market tracking, portfolio views, fundraising data, social signals, and Firebase-backed authentication and notifications.</p>
+              <div class="chip-list"><span class="chip">Dart</span><span class="chip">Flutter</span><span class="chip">GetX</span><span class="chip">Firebase</span></div>
+              <div class="agent-card-footer"><span>Crypto intelligence</span><span class="project-links"><a class="text-link" href="https://github.com/Tajudeeen/SeeTru" target="_blank" rel="noopener noreferrer" aria-label="Source for SeeTru">Source ↗</a></span></div>
+            </article>
+
+            <article class="agent-card" data-project="sendme" data-tags="product">
+              <div class="agent-card-topline">
+                <span class="project-logo logo-sendme"><img src="assets/projects/sendme.png" alt="SendMe logo" width="64" height="64" loading="lazy" decoding="async" /></span>
+                <div class="agent-card-statuses"><span class="status-pill status-brand">Flutter</span><span class="status-pill status-neutral">Mobile</span></div>
+              </div>
+              <div class="agent-card-heading"><div><h3>SendMe</h3></div></div>
+              <p class="project-tagline">Connect the errand with the runner.</p>
+              <p class="agent-description">A Flutter errand marketplace connecting task posters and runners. Includes separate client and tasker experiences, task discovery, profiles, and job matching flows.</p>
+              <div class="chip-list"><span class="chip">Dart</span><span class="chip">Flutter</span><span class="chip">Mobile</span><span class="chip">Marketplace</span></div>
+              <div class="agent-card-footer"><span>Errand marketplace</span><span class="project-links"><a class="text-link" href="https://github.com/Tajudeeen/SendMe" target="_blank" rel="noopener noreferrer" aria-label="Source for SendMe">Source ↗</a></span></div>
             </article>
           </div>
 
           <div class="state-panel" id="emptyState" hidden>
-            <p class="eyebrow">No projects returned</p>
-            <h2>Nothing in this category yet.</h2>
-            <p>Clear the filter to see all twelve projects.</p>
+            <p class="eyebrow">Try another search</p>
+            <h2>No matching builds.</h2>
+            <p>Clear the search and filters to see all 20 projects.</p>
           </div>
 
           <div class="pagination-row">
@@ -638,8 +528,8 @@
             <span>03</span>
             <h3>Public by default</h3>
             <p>
-              Source you can read beats a claim you have to believe. Every project here is
-              a public repo.
+              Source you can read beats a claim you have to believe. Public projects link
+              to their repos, and private work is labeled clearly.
             </p>
           </article>
         </section>
@@ -709,7 +599,7 @@
           <div class="flutter-grid">
             <article class="flutter-card">
               <div class="flutter-card-head">
-                <span class="flutter-avatar">FL</span>
+                <span class="flutter-avatar project-logo logo-seetru"><img src="assets/projects/seetru.svg" alt="SeeTru logo" width="64" height="64" loading="lazy" decoding="async" /></span>
                 <div>
                   <h3>SeeTru</h3>
                   <small>Crypto intelligence · Dart / Flutter</small>
@@ -726,7 +616,7 @@
 
             <article class="flutter-card">
               <div class="flutter-card-head">
-                <span class="flutter-avatar">SM</span>
+                <span class="flutter-avatar project-logo logo-sendme"><img src="assets/projects/sendme.png" alt="SendMe logo" width="64" height="64" loading="lazy" decoding="async" /></span>
                 <div>
                   <h3>SendMe</h3>
                   <small>Errand marketplace · Dart / Flutter</small>

@@ -865,6 +865,64 @@ body.splash-done .splash {
   letter-spacing: -0.03em;
 }
 
+/* Original app assets, source-defined marks, and text wordmarks. */
+.agent-card h3 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 1.7rem;
+  font-weight: 500;
+  letter-spacing: -0.03em;
+}
+
+.agent-card-topline {
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.project-logo {
+  display: inline-flex;
+  width: 64px;
+  height: 64px;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+}
+
+.project-logo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.logo-afterhours img { border-radius: 16px; }
+.logo-root img { width: 44px; height: 44px; }
+.logo-root { border-radius: 20px; border: 2px solid rgba(16, 185, 129, .3); background: linear-gradient(135deg, #0a2a1a, #0d1f15); }
+.logo-root img { filter: invert(100%); }
+.logo-ambit { width: 48px; height: 48px; border-radius: 12px 12px 4px 12px; background: #d8ff4f; color: #11130f; font-size: 1.3rem; font-weight: 900; box-shadow: 4px 4px 0 #11130f; }
+.logo-bulkhead { width: 48px; height: 48px; border-radius: 7px; background: #76d5c8; color: #0b1117; font-size: 1.3rem; font-weight: 800; }
+.logo-postern { width: 48px; height: 48px; border: 1px solid #4e417e; border-radius: 8px; color: #d3caff; background: linear-gradient(135deg, #342b53, #161326); font-size: 1.2rem; font-weight: 800; }
+.logo-trustpay, .logo-blackbox, .logo-parallax, .logo-cynosure { width: auto; min-height: 64px; padding: 10px 12px; border-radius: 10px; }
+.logo-trustpay { gap: 5px; color: #e8e6df; background: #0b0d0c; font-family: 'Iowan Old Style', 'Palatino Linotype', Georgia, serif; font-size: 1.05rem; }
+.logo-trustpay em { color: #c9a24b; font-style: normal; }
+.logo-blackbox { color: #e8e8e3; background: #111310; font-size: .85rem; font-weight: 500; letter-spacing: .15em; }
+.logo-parallax { color: #e8ecf3; background: #10141c; font-size: .95rem; font-stretch: condensed; }
+.logo-cynosure { display: flex; flex-direction: column; align-items: flex-start; color: #8b0000; font-family: Georgia, serif; font-size: 1.05rem; font-weight: 700; letter-spacing: .04em; }
+.logo-cynosure em { color: #111; font-weight: 400; }
+.logo-sendme { width: 152px; }
+.project-recency { margin-bottom: 6px; color: var(--muted); font-family: var(--mono); font-size: .65rem; text-transform: uppercase; letter-spacing: .08em; }
+.project-tagline { margin-top: 10px; color: var(--green); font-size: .9rem; font-weight: 700; line-height: 1.55; }
+.project-links { display: flex; flex-wrap: wrap; gap: 12px; justify-content: flex-end; }
+.agent-card-footer { flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+.agent-card .chip-list { margin-top: auto; margin-bottom: 0; padding-bottom: 20px; }
+.project-private { color: var(--muted); }
+.project-search { display: grid; gap: 8px; margin-bottom: 20px; }
+.project-search > span { color: var(--muted); font-size: .76rem; font-weight: 700; }
+.project-search input { width: 100%; min-height: 46px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface-strong); }
+.project-search input:focus { outline: 2px solid var(--green); outline-offset: 2px; }
+.no-js .search-panel { display: none; }
+
 .agent-description {
   min-height: 76px;
   margin: 18px 0 20px;
@@ -1035,6 +1093,7 @@ body.splash-done .splash {
 .flutter-card-head {
   display: flex;
   align-items: center;
+  flex-wrap: wrap;
   gap: 13px;
 }
 
@@ -1077,6 +1136,9 @@ body.splash-done .splash {
 .flutter-card a {
   margin-top: auto;
 }
+
+.flutter-avatar.project-logo { width: 64px; height: 64px; border: 0; background: transparent; }
+.flutter-avatar.logo-sendme { width: 152px; }
 
 /* ══════════ TIMELINE ══════════ */
 .timeline-section {
@@ -1309,6 +1371,10 @@ body.splash-done .splash {
 
 /* ══════════ RESPONSIVE ══════════ */
 @media (max-width: 1040px) {
+  .site-header { gap: 16px; }
+  .site-nav { gap: 18px; }
+  .network-badge { display: none; }
+
   .hero {
     grid-template-columns: minmax(0, 1fr);
     gap: 52px;
@@ -1443,7 +1509,8 @@ body.splash-done .splash {
 
   .category-grid,
   .agent-grid,
-  .stack-grid {
+  .stack-grid,
+  .flutter-grid {
     grid-template-columns: minmax(0, 1fr);
   }
 

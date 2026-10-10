@@ -157,6 +157,8 @@
   var emptyState = $('#emptyState');
   var filterNote = $('#filterNote');
   var total = cards.length;
+  var projectSearch = $('#projectSearch');
+  var activeFilter = 'all';
 
   var labels = {
     all: 'all',
@@ -166,34 +168,42 @@
     product: 'product',
   };
 
+  function filterProjects() {
+    var query = projectSearch ? projectSearch.value.trim().toLowerCase() : '';
+    var terms = query.split(/\s+/).filter(Boolean);
+    var shown = 0;
+    cards.forEach(function (card) {
+      var tags = (card.getAttribute('data-tags') || '').split(/\s+/);
+      var text = card.textContent.toLowerCase();
+      var matchesDomain = activeFilter === 'all' || tags.indexOf(activeFilter) !== -1;
+      var matchesSearch = terms.every(function (term) { return text.indexOf(term) !== -1; });
+      var match = matchesDomain && matchesSearch;
+      card.classList.toggle('is-hidden', !match);
+      if (match) shown++;
+    });
+    if (emptyState) emptyState.hidden = shown !== 0;
+    if (filterNote) {
+      filterNote.textContent = activeFilter === 'all' && !query
+        ? 'Showing all ' + total + ' projects.'
+        : 'Showing ' + shown + ' of ' + total + ' projects' +
+          (activeFilter !== 'all' ? ' in ' + labels[activeFilter] : '') +
+          (query ? ' matching “' + projectSearch.value.trim() + '”' : '') + '.';
+    }
+  }
+
   filterBtns.forEach(function (btn) {
     btn.addEventListener('click', function () {
-      var filter = btn.getAttribute('data-filter');
-
+      activeFilter = btn.getAttribute('data-filter');
       filterBtns.forEach(function (b) {
         var on = b === btn;
         b.classList.toggle('is-active', on);
-        b.setAttribute('aria-selected', on ? 'true' : 'false');
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
       });
-
-      var shown = 0;
-      cards.forEach(function (card) {
-        var tags = (card.getAttribute('data-tags') || '').split(/\s+/);
-        var match = filter === 'all' || tags.indexOf(filter) !== -1;
-        card.classList.toggle('is-hidden', !match);
-        if (match) shown++;
-      });
-
-      if (emptyState) emptyState.hidden = shown !== 0;
-
-      if (filterNote) {
-        filterNote.textContent =
-          filter === 'all'
-            ? 'Showing all ' + total + ' projects.'
-            : 'Showing ' + shown + ' of ' + total + ' projects in ' + labels[filter] + '.';
-      }
+      filterProjects();
     });
   });
+  if (projectSearch) projectSearch.addEventListener('input', filterProjects);
+  filterProjects();
 
   /* ── Contact form: validate, then hand off to the mail client ──
      Note: this is a static site with no backend, so it cannot send mail
