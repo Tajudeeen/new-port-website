@@ -1,29 +1,15 @@
-# Deeen Codes portfolio
+# Tajudeen Isah · Portfolio
 
-[Open the portfolio](https://deeencode.vercel.app/)
+[Portfolio](https://deeencode.vercel.app/) · [GitHub](https://github.com/Tajudeeen)
 
-A static, responsive portfolio with 20 project cards. Recent builds appear first: Remain, GapWitness, Interminal, AfterHours, and Allopal. Precursor and Bulkhead are included, and SeeTru and SendMe have separate cards.
+Static HTML, CSS and JavaScript. Run `python3 -m http.server 8000` and open [localhost:8000](http://localhost:8000). No build step is required.
 
-Every project has its actual asset, code-defined mark, or original wordmark, a tagline, a short scope description, technology chips, and available app/source links. Branding origins are recorded in [assets/projects/README.md](assets/projects/README.md).
+## Updating the portfolio
 
-## Run locally
+The first three articles in `#projectGrid` are featured. Keep one article per project, use a unique `data-project` and add space-separated filter names in `data-tags`. Search reads the card text and tags. Keep testnets, simulations and spending limits clear in the descriptions. See [asset sources](assets/projects/README.md).
 
-```sh
-python3 -m http.server 8000
-```
+The contact form opens an email draft for the visitor to send. Without JavaScript the full catalog and direct contact links remain available. Font subsets and their licenses are in `assets/fonts`.
 
-Open http://localhost:8000. No dependencies or build step are required.
+## Before publishing
 
-## Browse the catalog
-
-Search by name, chain, concept, or technology. Domain filters and search combine, and the result count updates automatically. Cards are present in HTML so projects and links also work without JavaScript.
-
-## Project status
-
-The catalog describes implemented scope, not a claim that every app is production ready. Remain links the original app before its isolated Paper Studio simulation and keeps real-money execution disabled. Allopal is marked in development with private source. Testnet and prototype projects are labeled. The old Cynosure deployment returned 404 on October 10, 2026, so its card links only to public source.
-
-App URLs come from the project's README or repository homepage. Availability can change independently of this portfolio. Do not add credentials, private keys, or operational configuration to cards or assets.
-
-## Validation
-
-Checked in Chromium on October 10, 2026: all 20 cards and taglines, logo loading, source/app link order, domain filters, combined search, empty results and recovery, mobile navigation, and the JavaScript-disabled fallback. Horizontal overflow checks passed at 320, 390, 768, and 1440 pixels. JavaScript syntax, SVG XML, local asset paths, unique IDs, and whitespace checks also passed.
+Run `node --check script.js` and `git diff --check`. Test a narrow mobile viewport and desktop, expand the catalog, combine a domain filter with a search, clear an empty result, and verify that an incomplete form focuses the first invalid field. Check the direct email link with scripting disabled.

@@ -1,6 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
-  <rect x="2" y="2" width="60" height="60" rx="14" ry="6" fill="#d8ff4f" stroke="#11130f" stroke-width="3"/>
-  <text x="32" y="33" text-anchor="middle" dominant-baseline="central"
-        font-family="Georgia, 'Times New Roman', serif" font-weight="700"
-        font-size="30" letter-spacing="-1" fill="#11130f">TI</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#09090c"/><path stroke="#b399ff" stroke-width="5" fill="none" d="M18 21 6 32l12 11M46 21l12 11-12 11M39 12 25 52"/></svg>

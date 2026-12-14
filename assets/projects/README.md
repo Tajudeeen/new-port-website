@@ -8,7 +8,7 @@ The portfolio uses the original app assets, wordmarks, and code-defined marks. S
 | GapWitness | [web/public/gapwitness-logo.svg](https://github.com/Tajudeeen/gapwitness/blob/248ba73d82a92a96b7f7d0fe932398ac4bb3e395/web/public/gapwitness-logo.svg) | Copied app asset |
 | Interminal | [src/components/ui/Logo.tsx](https://github.com/Tajudeeen/interminal-/blob/302309d7806003dd44c011e490dd8704c770c548/src/components/ui/Logo.tsx) | Reproduced source mark / wordmark |
 | AfterHours | [apps/web/public/logo.png](https://github.com/Tajudeeen/afterhour/blob/4af9aaec6f49551adfb2f3807c4c55c7ff74befe/apps/web/public/logo.png) | Copied app asset |
-| Allopal | Original Allopal app asset; source remains private. | Copied app asset |
+| Allopal | Original Allopal app asset. | Copied app asset |
 | Precursor | [apps/web/public/logo.svg](https://github.com/Tajudeeen/precursor/blob/517c6b1d3700870e10b5f2e332bf05960940286b/apps/web/public/logo.svg) | Copied app asset |
 | Bulkhead | [frontend/src/App.tsx](https://github.com/Tajudeeen/bulkhead/blob/2632e145a626fa0825a5ba57b2c4e468a983c32d/frontend/src/App.tsx) | Reproduced source mark / wordmark |
 | Sluice Markets | [frontend/public/favicon.svg](https://github.com/Tajudeeen/sluice/blob/c1a923649433f8c7dd654a5f27788f0c3b84a018/frontend/public/favicon.svg) | Copied app asset |
@@ -28,3 +28,11 @@ The portfolio uses the original app assets, wordmarks, and code-defined marks. S
 Taglines come from the app or README where a clear slogan exists. Other cards use concise portfolio descriptions of the implemented concept. A tagline is not deployment or production-readiness evidence.
 
 ROOT uses the Font Awesome Free 6.7.2 seedling icon, by Fonticons, Inc., under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Its source SVG retains the license comment.
+
+## Featured work
+
+- RetryToll uses `web/retrytoll.svg` and a screenshot of `web/landing.html` in [RetryToll](https://github.com/Tajudeeen/RetryToll).
+- Margin uses `public/icon.svg` and a screenshot of `public/index.html` in [Margin](https://github.com/Tajudeeen/margin).
+- Pact uses `public/pact-mark.svg` and `docs/images/pact-homepage.png` in [Pact](https://github.com/Tajudeeen/pact).
+
+The WebP previews live one directory above the logo files.
